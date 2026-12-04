@@ -40,8 +40,7 @@ import zipfile
 from pathlib import Path
 
 SLUG = "create-ultimate-selection-2"
-GAME_MINECRAFT = 432
-CLASS_MODPACKS = 4471
+PROJECT_ID = 1324409  # curseforge.com/minecraft/modpacks/create-ultimate-selection-2
 CF = "https://api.curseforge.com"
 MODRINTH = "https://api.modrinth.com/v2"
 UA = "create-pack-updater/1.0 (github.com/W3ST3L/create-pack)"
@@ -105,12 +104,9 @@ def toml_field(text: str, key: str) -> str | None:
 
 
 def latest_release() -> tuple[int, dict]:
-    res = http_json(
-        f"{CF}/v1/mods/search?gameId={GAME_MINECRAFT}&classId={CLASS_MODPACKS}&slug={SLUG}", cf=True
-    )["data"]
-    if not res:
-        sys.exit(f"modpack {SLUG!r} not found on CurseForge")
-    project_id = res[0]["id"]
+    # The project ID is fixed: some CurseForge API keys aren't allowed to use the
+    # search endpoint, so we don't look it up by slug.
+    project_id = PROJECT_ID
     files = http_json(f"{CF}/v1/mods/{project_id}/files?pageSize=50", cf=True)["data"]
     candidates = [
         f for f in files
