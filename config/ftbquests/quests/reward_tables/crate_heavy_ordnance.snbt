@@ -1,0 +1,28 @@
+{
+	id: "10C0000000000001"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "1001000000000001" }
+		{
+			count: 4
+			id: "1001000000000002"
+			item: {
+				count: 1
+				id: "createbigcannons:he_shell"
+			}
+		}
+		{ id: "1001000000000003" }
+		{
+			count: 4
+			id: "1001000000000004"
+			item: {
+				count: 1
+				id: "createbigcannons:impact_fuze"
+			}
+		}
+		{ id: "1001000000000005" }
+		{ id: "1001000000000006" }
+		{ id: "1001000000000007", item: { count: 1, id: "createbigcannons:recoil_spring" } }
+	]
+}

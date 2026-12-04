@@ -1,0 +1,56 @@
+{
+	id: "11C0000000000001"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			count: 16
+			id: "11C1000000000001"
+			item: {
+				count: 1
+				id: "create_new_age:copper_wire"
+			}
+		}
+		{
+			count: 4
+			id: "11C1000000000002"
+			item: {
+				count: 1
+				id: "create_new_age:carbon_brushes"
+			}
+		}
+		{
+			count: 2
+			id: "11C1000000000003"
+			item: {
+				count: 1
+				id: "create_new_age:layered_magnet"
+			}
+		}
+		{
+			count: 4
+			id: "11C1000000000004"
+			item: {
+				count: 1
+				id: "create_new_age:electrical_connector"
+			}
+		}
+		{
+			count: 4
+			id: "11C1000000000005"
+			item: {
+				count: 1
+				id: "create_new_age:overcharged_iron"
+			}
+		}
+		{
+			count: 2
+			id: "11C1000000000006"
+			item: {
+				count: 1
+				id: "create_new_age:overcharged_gold"
+			}
+		}
+		{ id: "11C1000000000007", item: { count: 1, id: "create_new_age:generator_coil" } }
+	]
+}

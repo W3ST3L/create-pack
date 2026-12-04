@@ -1,0 +1,13 @@
+name = "Smart Item Magnet"
+filename = "Item-Magnet-Neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9297aac3b06b93b8b569fc445cfe9b047e18e3ab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8866538
+project-id = 1692997

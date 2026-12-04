@@ -1,0 +1,14 @@
+{
+  "light": true,
+  "freeLantern": false,
+  "showLantern": true,
+  "clientLight": true,
+  "smoothLight": true,
+  "lightUpdatesPerSecond": 60,
+  "softInDaylight": false,
+  "clientBelt": false,
+  "leftSide": true,
+  "clinks": true,
+  "clinkVolume": 100,
+  "slotHintShown": false
+}

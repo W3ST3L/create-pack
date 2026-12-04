@@ -1,0 +1,13 @@
+# Mods added on top of Create Ultimate Selection 2.
+# The CurseForge auto-update keeps these .pw.toml files when it re-imports upstream.
+mods/badoptimizations.pw.toml
+mods/no-chat-reports.pw.toml
+mods/botany-pots.pw.toml
+mods/botany-pots-tiers.pw.toml
+mods/darksleep.pw.toml
+mods/ftb-essentials.pw.toml
+mods/ftb-ultimine-forge.pw.toml
+mods/createloconautics.pw.toml
+mods/mezzconfig.pw.toml
+mods/music-disc-maker.pw.toml
+mods/travelers-lantern.pw.toml

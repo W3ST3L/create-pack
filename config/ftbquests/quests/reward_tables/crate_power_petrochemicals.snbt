@@ -1,0 +1,44 @@
+{
+	id: "5C00000000000001"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "5001000000000001", item: { count: 1, id: "createdieselgenerators:diesel_bucket" } }
+		{ id: "5001000000000002", item: { count: 1, id: "createdieselgenerators:gasoline_bucket" } }
+		{ id: "5001000000000003", item: { count: 1, id: "createdieselgenerators:engine_turbocharger" } }
+		{
+			count: 4
+			id: "5001000000000004"
+			item: {
+				count: 1
+				id: "createdieselgenerators:canister"
+			}
+		}
+		{ id: "5001000000000005", item: { count: 1, id: "createaddition:modular_accumulator" } }
+		{
+			count: 2
+			id: "5001000000000006"
+			item: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+		}
+		{ id: "5001000000000007", item: { count: 1, id: "createaddition:alternator" } }
+		{
+			count: 8
+			id: "5001000000000008"
+			item: {
+				count: 1
+				id: "tfmg:plastic_sheet"
+			}
+		}
+		{
+			count: 4
+			id: "5001000000000009"
+			item: {
+				count: 1
+				id: "tfmg:bitumen"
+			}
+		}
+	]
+}

@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_diesel_generators"
+	group: "3333333333333003"
+	icon: {
+		id: "createdieselgenerators:diesel_engine"
+	}
+	id: "6A14EE63D7CE4888"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "772C896C185E400E"
+			rewards: [
+				{
+					id: "5789A083E0794700"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+				{
+					id: "45655433F4AE8B44"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "459B3B0C82761DD1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["772C896C185E400E"]
+			id: "6829BF8B2A3CE795"
+			rewards: [
+				{
+					id: "28E9CBCCB721E095"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_crank"
+					}
+					type: "item"
+				}
+				{
+					id: "30D63A63F89B4450"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "2CA5734D3D8121A2"
+				item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6829BF8B2A3CE795"]
+			id: "38A9A75F4BDD4824"
+			rewards: [
+				{
+					id: "1A845F8AFB294D8F"
+					item: {
+						count: 1
+						id: "createdieselgenerators:crude_oil_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "240A9C1F2C0C4E5B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7DD07BD0EDAA4826"
+				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38A9A75F4BDD4824"]
+			id: "4DC6BBD4C092FAE1"
+			rewards: [{
+				id: "058CE232857199D7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "72678A118A1D4825"
+				item: { count: 1, id: "createdieselgenerators:biodiesel_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DC6BBD4C092FAE1"]
+			id: "039D0067DB9FF3DE"
+			rewards: [{
+				id: "69718737811741FB"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "772CBB370F2C4F70"
+				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["039D0067DB9FF3DE"]
+			id: "64AB3C8EE2C1210B"
+			rewards: [{
+				id: "49CF49BAE5FC470D"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "circle"
+			tasks: [{
+				count: 2L
+				id: "7AE86BA49FEE4AA5"
+				item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38A9A75F4BDD4824"]
+			id: "02456E8D53714593"
+			rewards: [{
+				id: "3A9BADCEBCE1C5E1"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "1548725B7995443C"
+				item: { count: 1, id: "createdieselgenerators:burner" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["02456E8D53714593"]
+			id: "426271B658194784"
+			rewards: [{
+				id: "0F52A8E8A41A240C"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				count: 32L
+				id: "774845D4902D431D"
+				item: { count: 1, id: "createdieselgenerators:asphalt_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["426271B658194784"]
+			id: "72CDA84169314CCB"
+			rewards: [{
+				id: "7AE6A49790114FD6"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				count: 16L
+				id: "3F110F2BF884A3CB"
+				item: { count: 1, id: "createdieselgenerators:andesite_girder" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+	]
+}

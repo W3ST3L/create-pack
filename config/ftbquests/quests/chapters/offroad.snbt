@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "offroad"
+	group: "2222222222222002"
+	icon: {
+		id: "offroad:wheel_mount"
+	}
+	id: "21D0000000000001"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21D1000000000001"
+			rewards: [
+				{
+					id: "5A627A895CD2B318"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "56D79D33B4093F9E"
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6AA00419575B82FF"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21D1000000000001"]
+			id: "21D1000000000002"
+			rewards: [{
+				id: "22DAED9C8D4EDF96"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "089CC52DDE462EF9"
+				item: { count: 1, id: "offroad:small_tire" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21D1000000000002"]
+			id: "21D1000000000003"
+			rewards: [{
+				id: "76265FCE3F1C4BB4"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "55C9F49E53D3DB85"
+				item: { count: 1, id: "offroad:tire" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21D1000000000003"]
+			id: "21D1000000000004"
+			rewards: [
+				{
+					id: "75BF6027869E7254"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3FC11D650F70B179"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "278F1970601D1AD1"
+				item: { count: 1, id: "offroad:large_tire" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21D1000000000004"]
+			id: "21D1000000000005"
+			rewards: [
+				{
+					id: "5EB9D2D9E2B41DD7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "78209EA8775C0D4E"
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "4116D97B08B2CD03"
+				item: { count: 1, id: "offroad:monstrous_tire" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21D1000000000001"]
+			id: "21D1000000000006"
+			rewards: [
+				{
+					id: "2502CDC00FC9E462"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7B0177C8CDF0964D"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "27BE924D8099F578"
+				item: { count: 1, id: "offroad:rockcutting_wheel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21D1000000000006"]
+			id: "21D1000000000007"
+			rewards: [
+				{
+					id: "2A7555320D7A3008"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "301FDC9C45B57E72"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "34543B220ED85F3A"
+				item: { count: 1, id: "offroad:borehead_bearing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+}

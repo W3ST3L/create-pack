@@ -1,0 +1,158 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "1111111111111001"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "0601000000000001"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:experience_block"
+			}
+			id: "0601000000000010"
+			rewards: [
+				{
+					id: "0601000000000012"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+				{
+					id: "0601000000000013"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0601000000000011"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0601000000000010"]
+			id: "0601000000000020"
+			rewards: [
+				{
+					count: 4
+					id: "0601000000000022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0601000000000023"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0601000000000021"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0601000000000020"]
+			id: "0601000000000030"
+			rewards: [
+				{
+					id: "0601000000000032"
+					item: {
+						count: 1
+						id: "create:clipboard"
+					}
+					type: "item"
+				}
+				{
+					id: "0601000000000033"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0601000000000031"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0601000000000030"]
+			id: "0601000000000040"
+			rewards: [
+				{
+					count: 8
+					id: "0601000000000042"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "0601000000000043"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0601000000000041"
+				item: { count: 1, id: "create:shaft" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0601000000000040"]
+			id: "0601000000000050"
+			rewards: [
+				{
+					count: 8
+					id: "0601000000000052"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "0601000000000053"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0601000000000051"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

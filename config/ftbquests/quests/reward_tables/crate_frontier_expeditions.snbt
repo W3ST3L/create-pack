@@ -1,0 +1,41 @@
+{
+	id: "6BF69B3F70CF9305"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 4
+			id: "2DC9B2611F9F67CC"
+			item: {
+				count: 1
+				id: "creatingspace:aluminum_sheet"
+			}
+		}
+		{
+			count: 2
+			id: "32838FBB97F914B6"
+			item: {
+				count: 1
+				id: "creatingspace:basic_spacesuit_fabric"
+			}
+		}
+		{ id: "1E576446B42F1E3C", item: { count: 1, id: "create_submarine:ballast_vent" } }
+		{ id: "0A832D5F91A57258", item: { count: 1, id: "create_submarine:barometer" } }
+		{
+			count: 2
+			id: "656EEC62FE5340E8"
+			item: {
+				count: 1
+				id: "create_aquatic_ambitions:prismarine_alloy"
+			}
+		}
+		{
+			id: "2F2BB7B497B1C489"
+			item: {
+				count: 1
+				id: "createdieselgenerators:diesel_bucket"
+			}
+			weight: 0.5f
+		}
+	]
+}

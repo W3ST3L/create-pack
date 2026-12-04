@@ -1,0 +1,441 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "precision_automation"
+	group: "1111111111111001"
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "0605000000000001"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0605000000000010"
+			rewards: [
+				{
+					count: 8
+					id: "0605000000000013"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000014"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0605000000000011"
+					item: { count: 1, id: "create:blaze_burner" }
+					type: "item"
+				}
+				{
+					id: "0605000000000012"
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000010"]
+			id: "0605000000000020"
+			rewards: [
+				{
+					count: 4
+					id: "0605000000000022"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000023"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000021"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000020"]
+			id: "0605000000000030"
+			rewards: [
+				{
+					id: "0605000000000032"
+					item: {
+						count: 1
+						id: "create:brass_hand"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000033"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000031"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000030"]
+			id: "0605000000000040"
+			rewards: [
+				{
+					count: 2
+					id: "0605000000000042"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0605000000000043"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0605000000000044"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0605000000000041"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000040"]
+			id: "0605000000000050"
+			rewards: [
+				{
+					count: 3
+					id: "0605000000000052"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000053"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000051"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000050"]
+			id: "0605000000000060"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0605000000000062"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0605000000000063"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0605000000000061"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0605000000000020"]
+			id: "0605000000000100"
+			rewards: [
+				{
+					count: 2
+					id: "0605000000000102"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000103"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000101"
+				item: { count: 1, id: "create:brass_funnel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0605000000000100"]
+			id: "0605000000000110"
+			rewards: [
+				{
+					count: 2
+					id: "0605000000000112"
+					item: {
+						count: 1
+						id: "create:brass_tunnel"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000113"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000111"
+				item: { count: 1, id: "create:brass_tunnel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0605000000000110"]
+			id: "0605000000000120"
+			rewards: [{
+				id: "0605000000000123"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0605000000000121"
+					item: { count: 1, id: "create:smart_chute" }
+					type: "item"
+				}
+				{
+					id: "0605000000000122"
+					item: { count: 1, id: "create:attribute_filter" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0605000000000120"]
+			id: "0605000000000130"
+			rewards: [
+				{
+					id: "0605000000000132"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000133"
+					type: "xp"
+					xp: 125
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000131"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0605000000000020"]
+			id: "0605000000000200"
+			rewards: [
+				{
+					id: "0605000000000202"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000203"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000201"
+				item: { count: 1, id: "create:rotation_speed_controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0605000000000200"]
+			id: "0605000000000210"
+			rewards: [{
+				id: "0605000000000212"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000211"
+				item: { count: 1, id: "create:sequenced_gearshift" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0605000000000210"]
+			id: "0605000000000220"
+			rewards: [{
+				id: "0605000000000223"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0605000000000221"
+					item: { count: 1, id: "create:stockpile_switch" }
+					type: "item"
+				}
+				{
+					id: "0605000000000222"
+					item: { count: 1, id: "create:content_observer" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0605000000000220"]
+			id: "0605000000000230"
+			rewards: [
+				{
+					count: 4
+					id: "0605000000000233"
+					item: {
+						count: 1
+						id: "create:nixie_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "0605000000000234"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0605000000000231"
+					item: { count: 1, id: "create:display_link" }
+					type: "item"
+				}
+				{
+					id: "0605000000000232"
+					item: { count: 1, id: "create:display_board" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0605000000000230"]
+			id: "0605000000000240"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0605000000000242"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0605000000000243"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0605000000000241"
+				item: { count: 1, id: "create:elevator_pulley" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+	]
+}

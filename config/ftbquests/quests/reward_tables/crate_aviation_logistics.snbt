@@ -1,0 +1,49 @@
+{
+	id: "7C00000000000001"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "7001000000000001"
+			item: {
+				count: 1
+				id: "aeronautics:levitite"
+			}
+		}
+		{ id: "7001000000000002", item: { count: 1, id: "aeronautics:andesite_propeller" } }
+		{
+			count: 4
+			id: "7001000000000003"
+			item: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+		}
+		{
+			id: "7001000000000004"
+			item: {
+				count: 1
+				id: "simulated:gyroscopic_mechanism"
+			}
+			weight: 0.5f
+		}
+		{ id: "7001000000000005", item: { count: 1, id: "simulated:rope_winch" } }
+		{
+			id: "7001000000000006"
+			item: {
+				count: 1
+				id: "simulated:steering_wheel"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "7001000000000007"
+			item: {
+				count: 1
+				id: "aeroworks:joystick"
+			}
+			weight: 0.5f
+		}
+	]
+}

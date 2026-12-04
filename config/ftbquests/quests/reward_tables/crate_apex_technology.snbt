@@ -1,0 +1,49 @@
+{
+	id: "6C00000000000001"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 8
+			id: "6001000000000001"
+			item: {
+				count: 1
+				id: "ae2:fluix_crystal"
+			}
+		}
+		{
+			count: 4
+			id: "6001000000000002"
+			item: {
+				count: 1
+				id: "ae2:engineering_processor"
+			}
+		}
+		{ id: "6001000000000003", item: { count: 1, id: "ae2:item_storage_cell_64k" } }
+		{
+			count: 4
+			id: "6001000000000004"
+			item: {
+				count: 1
+				id: "ae2:wireless_booster"
+			}
+		}
+		{
+			count: 2
+			id: "6001000000000005"
+			item: {
+				count: 1
+				id: "mekanism:alloy_atomic"
+			}
+		}
+		{
+			count: 4
+			id: "6001000000000006"
+			item: {
+				count: 1
+				id: "mekanism:alloy_reinforced"
+			}
+		}
+		{ id: "6001000000000007", item: { count: 1, id: "mekanism:teleportation_core" } }
+	]
+}

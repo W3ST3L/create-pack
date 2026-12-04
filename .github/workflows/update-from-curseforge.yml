@@ -1,0 +1,96 @@
+name: Update from CurseForge
+
+# Checks CurseForge daily for a new Create Ultimate Selection 2 release and,
+# if there is one, re-imports it into this packwiz pack and pushes the result.
+# The Minecraft server picks it up at its next restart.
+#
+# Needs the repository secret CF_API_KEY (a CurseForge Core API key from
+# https://console.curseforge.com). Without it, the job skips itself.
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # daily, 06:17 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-import even if already on the latest release"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-from-curseforge
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_KEY: ${{ secrets.CF_API_KEY }}
+    steps:
+      - name: Check for API key
+        id: key
+        run: |
+          if [ -z "$CF_API_KEY" ]; then
+            echo "::warning::CF_API_KEY secret is not set; skipping CurseForge update check."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ok == 'true'
+
+      - uses: actions/setup-go@v5
+        if: steps.key.outputs.ok == 'true'
+        with:
+          go-version: "1.23"
+          cache: false
+
+      - name: Install packwiz
+        if: steps.key.outputs.ok == 'true'
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Import latest release
+        id: import
+        if: steps.key.outputs.ok == 'true'
+        env:
+          PACKWIZ: /home/runner/go/bin/packwiz
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: python3 scripts/update_from_curseforge.py
+
+      - name: Commit and push
+        if: steps.import.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -m "Update to ${{ steps.import.outputs.version }}"
+          git push
+
+      - name: Open an issue for hand-placed mods
+        if: steps.import.outputs.manual_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The pack was updated to **${{ steps.import.outputs.version }}**."
+            echo
+            echo "Some mods block third-party downloads on CurseForge and aren't on Modrinth,"
+            echo "so the server can't fetch them automatically. Make sure \`/home/container/mods\`"
+            echo "on the server holds exactly these files (download from CurseForge, remove old versions):"
+            echo
+            echo '| Mod | File | CurseForge |'
+            echo '|---|---|---|'
+            tail -n +2 manual-mods.tsv | while IFS=$'\t' read -r slug fn proj file origin; do
+              echo "| $slug | \`$fn\` | https://www.curseforge.com/projects/$proj |"
+            done
+          } > body.md
+          gh issue create --title "Manual mods changed in ${{ steps.import.outputs.version }}" --body-file body.md

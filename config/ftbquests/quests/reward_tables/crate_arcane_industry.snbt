@@ -1,0 +1,33 @@
+{
+	id: "12C0000000000001"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ id: "12C1000000000001", item: { components: { "ftbquests:missing_item": "create_enchantment_industry:experience_bucket" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "12C1000000000002", item: { components: { "ftbquests:missing_item": "create_enchantment_industry:experience_cake" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 4
+			id: "12C1000000000003"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_enchantment_industry:super_experience_nugget"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "12C1000000000004", item: { components: { "ftbquests:missing_item": "create_enchantment_industry:enchanting_template" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "12C1000000000005", item: { components: { "ftbquests:missing_item": "create_enchantment_industry:super_enchanting_template" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			id: "12C1000000000006"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_enchantment_industry:printer"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 0.2f
+		}
+	]
+}

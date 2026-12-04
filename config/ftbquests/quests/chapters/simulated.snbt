@@ -1,0 +1,374 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simulated"
+	group: "2222222222222002"
+	icon: {
+		id: "simulated:steering_wheel"
+	}
+	id: "21B0000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21B1000000000001"
+			rewards: [
+				{
+					id: "2AEF825D9B3B3923"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5D25B8D01C17D605"
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "055CCCF387FAF724"
+				item: { count: 1, id: "simulated:steering_wheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000002"
+			rewards: [{
+				id: "3A18DE176E95712C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0B1064B4BB1B14B3"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000003"
+			rewards: [
+				{
+					id: "138CAE059D63FDE2"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "38A1B2B506A676A5"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "4C33D2E428C4BEF1"
+				item: { count: 1, id: "aeroworks:joystick" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000004"
+			rewards: [{
+				id: "33D7D0A958D5C870"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "07838217741FAB18"
+				item: { count: 1, id: "simulated:iron_handle" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000005"
+			rewards: [{
+				id: "0843A3166F55993F"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "259CD4E43F2D3E2F"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21B1000000000005"]
+			id: "21B1000000000006"
+			rewards: [{
+				id: "65F44ED346855EB9"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "709ED97D7B6C94E7"
+				item: { count: 1, id: "simulated:velocity_sensor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21B1000000000005"]
+			id: "21B1000000000007"
+			rewards: [
+				{
+					id: "7A21852BAA992CD0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1A54A16B0442FFE5"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "732663DA2C636135"
+				item: { count: 1, id: "aeroworks:gyroscope" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21B1000000000006"]
+			id: "21B1000000000008"
+			rewards: [{
+				id: "06EA6FF0C70396DC"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "2C9E1C275E0C2E47"
+				item: { count: 1, id: "simulated:optical_sensor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000009"
+			rewards: [{
+				id: "5F9482320C755201"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5AC33F58017FF1DF"
+				item: { count: 1, id: "simulated:contraption_diagram" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["21B1000000000001"]
+			id: "21B1000000000010"
+			rewards: [{
+				id: "557B17F50063C918"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "524CDB33F06DD20D"
+				item: { count: 1, id: "aeroworks:mechanical_servo" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21B1000000000010"]
+			id: "21B1000000000011"
+			rewards: [{
+				id: "180F238FED4D27E6"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "522CE9DDE780E9B9"
+				item: { count: 1, id: "aeroworks:stepper_servo" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21B1000000000010"]
+			id: "21B1000000000012"
+			rewards: [
+				{
+					id: "65E3B1228A274A82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1DEA334D0CB4F447"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "1D6E1B8B2FB380A4"
+				item: { count: 1, id: "simulated:swivel_bearing" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21B1000000000010"]
+			id: "21B1000000000013"
+			rewards: [{
+				id: "51993A8026DDFEFE"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "5724D3FCF6FB044C"
+				item: { count: 1, id: "simulated:torsion_spring" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21B1000000000002"]
+			id: "21B1000000000014"
+			rewards: [{
+				id: "2CE9AAA65E7B51C8"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "2838A5D0504196DE"
+				item: { count: 1, id: "simulated:analog_transmission" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21B1000000000014"]
+			id: "21B1000000000015"
+			rewards: [
+				{
+					id: "753BBBFD2E9A2175"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "107257EF88397050"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "286ADBCF95EF7A8A"
+				item: { count: 1, id: "simulated:modulating_linked_receiver" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["21B1000000000015"]
+			id: "21B1000000000016"
+			rewards: [{
+				id: "2FF7BC1FFC270A8B"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [
+				{
+					id: "5A98EDF7E38B4565"
+					item: { count: 1, id: "simulated:redstone_inductor" }
+					type: "item"
+				}
+				{
+					id: "17C98D693D04354D"
+					item: { count: 1, id: "simulated:redstone_accumulator" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["21B1000000000002"]
+			id: "21B1000000000017"
+			rewards: [
+				{
+					id: "673C991EBB85F621"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "358F4B807120D242"
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "6F980DDBA5F34AB9"
+					item: { count: 1, id: "simulated:laser_pointer" }
+					type: "item"
+				}
+				{
+					id: "7B655B2D14B06AF2"
+					item: { count: 1, id: "simulated:laser_sensor" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21B1000000000004"]
+			id: "21B1000000000018"
+			rewards: [{
+				id: "4C56507698BB5F91"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "631E912EAA50A24C"
+				item: { count: 1, id: "simulated:linked_typewriter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21B1000000000018"]
+			id: "21B1000000000019"
+			rewards: [{
+				id: "13952CE42298A9CA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "798C5D7616B754E1"
+				item: { count: 1, id: "simulated:white_nameplate" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+	]
+}

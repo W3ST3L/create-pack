@@ -1,0 +1,4 @@
+*.bak
+*.bak.*
+config/resourceful-config-web.json
+*.jar

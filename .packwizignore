@@ -1,0 +1,12 @@
+# Repo tooling and docs: never shipped to the server
+.github/
+scripts/
+server/
+README.md
+extra-mods.txt
+manual-mods.tsv
+upstream.json
+# Config backups and files holding secrets
+*.bak
+*.bak.*
+config/resourceful-config-web.json

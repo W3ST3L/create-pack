@@ -1,0 +1,13 @@
+name = "Create Aeronautics: FTB Chunks"
+filename = "create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "910b2ac64b1a0997665ea38ff30d55d21c8bf519"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9663793
+project-id = 1530014

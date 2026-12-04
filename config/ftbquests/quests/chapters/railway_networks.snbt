@@ -1,0 +1,282 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "railway_networks"
+	group: "1111111111111001"
+	icon: {
+		id: "create:track"
+	}
+	id: "0606000000000001"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0606000000000010"
+			rewards: [
+				{
+					count: 4
+					id: "0606000000000013"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "0606000000000014"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0606000000000011"
+					item: { count: 1, id: "create:sturdy_sheet" }
+					type: "item"
+				}
+				{
+					id: "0606000000000012"
+					item: { count: 1, id: "create:railway_casing" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0606000000000010"]
+			id: "0606000000000020"
+			rewards: [
+				{
+					count: 32
+					id: "0606000000000023"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					id: "0606000000000024"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0606000000000021"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+				{
+					id: "0606000000000022"
+					item: { count: 1, id: "create:mechanical_roller" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0606000000000020"]
+			id: "0606000000000030"
+			rewards: [
+				{
+					id: "0606000000000032"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+				{
+					id: "0606000000000033"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000031"
+				item: { count: 1, id: "create:track_station" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0606000000000030"]
+			id: "0606000000000040"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0606000000000042"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0606000000000043"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0606000000000041"
+				item: { count: 1, id: "create:controls" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0606000000000040"]
+			id: "0606000000000050"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0606000000000052"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0606000000000053"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000051"
+				item: { count: 1, id: "create:schedule" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0606000000000020"]
+			id: "0606000000000100"
+			rewards: [
+				{
+					count: 2
+					id: "0606000000000102"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+				{
+					id: "0606000000000103"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000101"
+				item: { count: 1, id: "create:track_signal" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0606000000000100"]
+			id: "0606000000000110"
+			rewards: [{
+				id: "0606000000000112"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000111"
+				item: { count: 1, id: "create:track_observer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0606000000000110"]
+			id: "0606000000000120"
+			rewards: [{
+				id: "0606000000000123"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0606000000000121"
+					item: { count: 1, id: "create_things_and_misc:train_buffer" }
+					type: "item"
+				}
+				{
+					id: "0606000000000122"
+					item: { count: 1, id: "create_things_and_misc:train_stop" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0606000000000040"]
+			id: "0606000000000200"
+			rewards: [{
+				id: "0606000000000202"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000201"
+				item: { count: 1, id: "create_things_and_misc:portable_whistle" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0606000000000200"]
+			id: "0606000000000210"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0606000000000212"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0606000000000213"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0606000000000211"
+				item: { count: 1, id: "create_things_and_misc:brass_speaker" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+	]
+}

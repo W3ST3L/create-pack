@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fluid_dynamics"
+	group: "1111111111111001"
+	icon: {
+		id: "create:fluid_tank"
+	}
+	id: "0604000000000001"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0604000000000010"
+			rewards: [
+				{
+					count: 4
+					id: "0604000000000013"
+					item: {
+						count: 1
+						id: "create:copper_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000014"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0604000000000011"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "0604000000000012"
+					item: { count: 1, id: "create:copper_casing" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0604000000000010"]
+			id: "0604000000000020"
+			rewards: [
+				{
+					count: 8
+					id: "0604000000000023"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000024"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0604000000000021"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "0604000000000022"
+					item: { count: 1, id: "create:mechanical_pump" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0604000000000020"]
+			id: "0604000000000030"
+			rewards: [
+				{
+					count: 4
+					id: "0604000000000032"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000033"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000031"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0604000000000030"]
+			id: "0604000000000040"
+			rewards: [
+				{
+					id: "0604000000000042"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0604000000000043"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0604000000000044"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0604000000000041"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0604000000000040"]
+			id: "0604000000000050"
+			rewards: [
+				{
+					count: 8
+					id: "0604000000000052"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000053"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000051"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0604000000000020"]
+			id: "0604000000000100"
+			rewards: [
+				{
+					count: 8
+					id: "0604000000000102"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000103"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000101"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0604000000000100"]
+			id: "0604000000000110"
+			rewards: [
+				{
+					id: "0604000000000112"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000113"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000111"
+				item: { count: 1, id: "create:item_drain" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0604000000000110"]
+			id: "0604000000000120"
+			rewards: [
+				{
+					count: 4
+					id: "0604000000000122"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000123"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000121"
+				item: { count: 1, id: "create:portable_fluid_interface" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0604000000000010"]
+			id: "0604000000000200"
+			rewards: [{
+				id: "0604000000000203"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0604000000000201"
+					item: { count: 1, id: "create:copper_diving_helmet" }
+					type: "item"
+				}
+				{
+					id: "0604000000000202"
+					item: { count: 1, id: "create:copper_diving_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0604000000000200"]
+			id: "0604000000000210"
+			rewards: [
+				{
+					id: "0604000000000212"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "0604000000000213"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0604000000000211"
+				item: { count: 1, id: "create:copper_backtank" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0604000000000210"]
+			id: "0604000000000220"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0604000000000223"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0604000000000224"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0604000000000221"
+					item: { count: 1, id: "create:netherite_diving_helmet" }
+					type: "item"
+				}
+				{
+					id: "0604000000000222"
+					item: { count: 1, id: "create:netherite_backtank" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+	]
+}

@@ -1,0 +1,14 @@
+name = "rpg-potions"
+filename = "RPG Potions - Neoforge - MC 1.21.1 - 1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZBslV1VK/versions/YpuVUPTf/RPG%20Potions%20-%20Neoforge%20-%20MC%201.21.1%20-%201.0.0.jar"
+hash-format = "sha512"
+hash = "cd9528afc720069b7818b62c60f8bcc56e127d439344d2e609535a94561230bd56ddab8672c1b7f0028ea6836a56cddc623af693d54212e5902433605b1b9c21"
+
+[update]
+[update.modrinth]
+mod-id = "ZBslV1VK"
+version = "YpuVUPTf"
+

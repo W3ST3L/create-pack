@@ -1,0 +1,834 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_08_beyond_the_sky"
+	group: "2222222222222002"
+	icon: {
+		id: "creatingspace:rocket_engine"
+	}
+	id: "79C23EB453C1751F"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "22E182E7D3F3C5C2"
+			rewards: [
+				{
+					count: 8
+					id: "24A5E466393CAB9F"
+					item: {
+						count: 1
+						id: "creatingspace:basic_spacesuit_fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "4762FC0AD3192EA0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5033C1A85268623C"
+				item: { count: 1, id: "creatingspace:basic_spacesuit_fabric" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22E182E7D3F3C5C2"]
+			id: "15A40415BAEFB9BF"
+			rewards: [
+				{
+					count: 4
+					id: "0959822A41891FE4"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0C5A93CF2A5886A9"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "3078FFB8DCEBCD91"
+				item: { count: 1, id: "creatingspace:copper_oxygen_backtank" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15A40415BAEFB9BF"]
+			id: "3141226E055ABBCD"
+			rewards: [
+				{
+					count: 4
+					id: "5421571912F7CC59"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "5BEBACCD851A8737"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "785D5FA5B66BD60C"
+				item: { count: 1, id: "creatingspace:air_liquefier" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3141226E055ABBCD"]
+			id: "7EC0C5FF99D8B036"
+			rewards: [
+				{
+					count: 16
+					id: "33BA3FC595253402"
+					item: {
+						count: 1
+						id: "creatingspace:aluminum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "764DBFB49FB04DE4"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "33F4B75B831C4853"
+				item: { count: 1, id: "creatingspace:aluminum_sheet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EC0C5FF99D8B036"]
+			id: "2EBC18384EB40B4B"
+			rewards: [
+				{
+					count: 8
+					id: "5D0FD81584D30897"
+					item: {
+						count: 1
+						id: "creatingspace:rocket_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "4969A1FCE721D6F6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "21004CD94A93415E"
+				item: { count: 1, id: "creatingspace:rocket_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EBC18384EB40B4B"]
+			id: "1AEED208B2B3A371"
+			rewards: [
+				{
+					id: "535F8168EB23CFEB"
+					item: {
+						count: 1
+						id: "creatingspace:flight_recorder"
+					}
+					type: "item"
+				}
+				{
+					id: "3EFA0F7F9051B585"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "627D8298607BB16B"
+				item: { count: 1, id: "creatingspace:rocket_controls" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1AEED208B2B3A371"
+				"318261CAEA9B780B"
+				"26A432FC6E55CBF8"
+			]
+			id: "007E9FA3F35BD0FD"
+			rewards: [
+				{
+					count: 16
+					id: "56792140D160A55A"
+					item: {
+						count: 1
+						id: "creatingspace:space_food"
+					}
+					type: "item"
+				}
+				{
+					id: "61B49C5EB08CC973"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1B8C0D9C195597BE"
+				item: { count: 1, id: "creatingspace:big_rocket_engine" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22E182E7D3F3C5C2"]
+			id: "2080339495A1EDD6"
+			rewards: [
+				{
+					count: 8
+					id: "1567AF7C6DCF1853"
+					item: {
+						count: 1
+						id: "creatingspace:basic_spacesuit_fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "55615F8D2FAC2819"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5BB7ED8381A33071"
+					item: { count: 1, id: "creatingspace:basic_spacesuit_helmet" }
+					type: "item"
+				}
+				{
+					id: "287B1ABFDA06353C"
+					item: { count: 1, id: "creatingspace:basic_spacesuit_boots" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3141226E055ABBCD"]
+			id: "5C5EAC2A60EC458F"
+			rewards: [
+				{
+					count: 4
+					id: "28D5DF023500E67D"
+					item: {
+						count: 1
+						id: "creatingspace:advanced_spacesuit_fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "0886FFF2354F9C06"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3423834B6EBB15EC"
+				item: { count: 1, id: "creatingspace:advanced_spacesuit_fabric" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5C5EAC2A60EC458F"]
+			id: "5574DB16C3A87AC4"
+			rewards: [
+				{
+					count: 2
+					id: "2791462F4AFEE820"
+					item: {
+						count: 1
+						id: "creatingspace:cryogenic_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "3460459D83361889"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "62854FF3A17A2F46"
+				item: { count: 1, id: "creatingspace:cryogenic_tank" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5574DB16C3A87AC4"]
+			id: "318261CAEA9B780B"
+			rewards: [
+				{
+					count: 4
+					id: "2958F6DCA6FB1EC6"
+					item: {
+						count: 1
+						id: "creatingspace:aluminum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "036EC1D09E9ED69A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0AFD9228FC172452"
+				item: { count: 1, id: "creatingspace:air_liquefier" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7EC0C5FF99D8B036"]
+			id: "53E0C146DDFCA728"
+			rewards: [
+				{
+					id: "43EB971872704F29"
+					item: {
+						count: 1
+						id: "creatingspace:engine_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "4B5E276137E3646F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0160273378F20CC5"
+				item: { count: 1, id: "creatingspace:rocket_engineer_table" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53E0C146DDFCA728"]
+			id: "142E4784F7C9212D"
+			rewards: [
+				{
+					count: 2
+					id: "53051256E9E8E9EE"
+					item: {
+						count: 1
+						id: "creatingspace:bell_nozzle"
+					}
+					type: "item"
+				}
+				{
+					id: "7888D71C246CB018"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "083AD7B781D8DE80"
+				item: { count: 1, id: "creatingspace:bell_nozzle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"142E4784F7C9212D"
+				"0801000000000006"
+			]
+			id: "26A432FC6E55CBF8"
+			rewards: [
+				{
+					count: 4
+					id: "3910BD94388C5DD3"
+					item: {
+						count: 1
+						id: "creatingspace:aluminum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5E7B84E0E2BB95AD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "498CE7398B1C870E"
+				item: { count: 1, id: "creatingspace:small_rocket_engine" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15A40415BAEFB9BF"]
+			id: "0801000000000001"
+			rewards: [
+				{
+					count: 8
+					id: "0803000000000001"
+					item: {
+						count: 1
+						id: "creatingspace:nickel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000002"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000001"
+				item: { count: 1, id: "creatingspace:raw_nickel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0801000000000001"]
+			id: "0801000000000002"
+			rewards: [
+				{
+					count: 8
+					id: "0803000000000003"
+					item: {
+						count: 1
+						id: "creatingspace:nickel_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000004"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000002"
+				item: { count: 1, id: "creatingspace:nickel_sheet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0801000000000002"]
+			id: "0801000000000003"
+			rewards: [
+				{
+					count: 4
+					id: "0803000000000005"
+					item: {
+						count: 1
+						id: "creatingspace:cobalt_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000006"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000003"
+				item: { count: 1, id: "creatingspace:cobalt_sheet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0801000000000003"]
+			id: "0801000000000004"
+			rewards: [
+				{
+					count: 4
+					id: "0803000000000007"
+					item: {
+						count: 1
+						id: "creatingspace:cobalt_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000008"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000004"
+				item: { count: 1, id: "creatingspace:cobalt_block" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["53E0C146DDFCA728"]
+			id: "0801000000000006"
+			rewards: [
+				{
+					count: 4
+					id: "080300000000000B"
+					item: {
+						count: 1
+						id: "creatingspace:aluminum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "080300000000000C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000006"
+				item: { count: 1, id: "creatingspace:combustion_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26A432FC6E55CBF8"]
+			id: "0801000000000007"
+			rewards: [
+				{
+					count: 2
+					id: "080300000000000D"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "080300000000000E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000007"
+				item: { count: 1, id: "creatingspace:flow_meter" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["318261CAEA9B780B"]
+			id: "0801000000000008"
+			rewards: [
+				{
+					count: 4
+					id: "080300000000000F"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000010"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000008"
+				item: { count: 1, id: "creatingspace:mechanical_electrolyzer" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0801000000000008"]
+			id: "0801000000000009"
+			rewards: [
+				{
+					id: "0803000000000011"
+					item: {
+						count: 1
+						id: "creatingspace:cryogenic_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000012"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0802000000000009"
+				item: { count: 1, id: "creatingspace:aerospike_plug" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0801000000000009"]
+			id: "080100000000000A"
+			rewards: [
+				{
+					id: "0803000000000013"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000014"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "080200000000000A"
+				item: { count: 1, id: "creatingspace:netherite_oxygen_backtank" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"007E9FA3F35BD0FD"
+				"0801000000000007"
+			]
+			id: "080100000000000B"
+			rewards: [
+				{
+					count: 16
+					id: "0803000000000015"
+					item: {
+						count: 1
+						id: "creatingspace:space_food"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000016"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "080200000000000B"
+				item: { count: 1, id: "creatingspace:flight_recorder" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["080100000000000B"]
+			id: "080100000000000C"
+			rewards: [
+				{
+					count: 16
+					id: "0803000000000017"
+					item: {
+						count: 1
+						id: "creatingspace:moon_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "0803000000000018"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "080200000000000C"
+				item: { count: 1, id: "creatingspace:moon_surface_regolith" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["080100000000000C"]
+			id: "080100000000000D"
+			rewards: [
+				{
+					count: 8
+					id: "0803000000000019"
+					item: {
+						count: 1
+						id: "creatingspace:aluminum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "080300000000001A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "080200000000000D"
+				item: { count: 1, id: "creatingspace:air_liquefier" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["080100000000000C"]
+			id: "080100000000000E"
+			rewards: [
+				{
+					id: "080300000000001B"
+					table_id: 7779576103107007237L
+					type: "loot"
+				}
+				{
+					id: "080300000000001C"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "080200000000000E"
+				item: { count: 1, id: "creatingspace:mars_surface_regolith" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["080100000000000E"]
+			id: "080100000000000F"
+			rewards: [
+				{
+					id: "080300000000001D"
+					item: {
+						count: 1
+						id: "creatingspace:cobalt_block"
+					}
+					type: "item"
+				}
+				{
+					id: "080300000000001E"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "080200000000000F"
+				item: { count: 1, id: "creatingspace:mars_stone" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.5d
+		}
+	]
+}

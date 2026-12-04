@@ -1,0 +1,416 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_13_transit_networks"
+	group: "3333333333333003"
+	icon: {
+		id: "railways:black_conductor_cap"
+	}
+	id: "1300000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1301000000000001"
+			rewards: [
+				{
+					count: 16
+					id: "1302000000000001"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000002"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1303000000000001"
+				item: { count: 1, id: "railways:black_conductor_cap" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000001"]
+			id: "1301000000000002"
+			rewards: [
+				{
+					count: 4
+					id: "1302000000000003"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000004"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1303000000000002"
+				item: { count: 1, id: "railways:conductor_whistle" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000002"]
+			id: "1301000000000003"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000005"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000006"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1303000000000003"
+				item: { count: 1, id: "railways:track_switch_andesite" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000003"]
+			id: "1301000000000004"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000007"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000008"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1303000000000004"
+				item: { count: 1, id: "railways:track_switch_brass" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000004"]
+			id: "1301000000000005"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000009"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "130200000000000A"
+					type: "xp"
+					xp: 125
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1303000000000005"
+				item: { count: 1, id: "railways:track_coupler" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000005"]
+			id: "1301000000000006"
+			rewards: [
+				{
+					count: 4
+					id: "130200000000000B"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "130200000000000C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1303000000000006"
+				item: { count: 1, id: "railways:semaphore" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301000000000002"]
+			id: "1301000000000009"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000011"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000012"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1303000000000009"
+				item: { count: 1, id: "railways:fuel_tank" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1301000000000009"]
+			id: "130100000000000A"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000013"
+					item: {
+						count: 1
+						id: "create:copper_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000014"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "130300000000000A"
+				item: { count: 1, id: "railways:portable_fuel_interface" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["130100000000000A"]
+			id: "130100000000000C"
+			rewards: [
+				{
+					count: 4
+					id: "1302000000000017"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000018"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "130300000000000C"
+				item: { count: 1, id: "railways:smokestack_caboosestyle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["130100000000000C"]
+			id: "130100000000000B"
+			rewards: [
+				{
+					count: 4
+					id: "1302000000000015"
+					item: {
+						count: 1
+						id: "railways:locometal_smokebox"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000016"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "130300000000000B"
+				item: { count: 1, id: "railways:locometal_smokebox" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1301000000000002"]
+			id: "1301000000000007"
+			rewards: [
+				{
+					id: "130200000000000D"
+					table_id: 1423137482249076737L
+					type: "loot"
+				}
+				{
+					id: "130200000000000E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1303000000000007"
+				item: { count: 1, id: "createrailwaysnavigator:navigator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1301000000000007"]
+			id: "130100000000000D"
+			rewards: [
+				{
+					count: 2
+					id: "1302000000000019"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "130200000000001A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "130300000000000D"
+				item: { count: 1, id: "createrailwaysnavigator:train_station_clock" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["130100000000000D"]
+			id: "1301000000000008"
+			rewards: [
+				{
+					count: 2
+					id: "130200000000000F"
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+				{
+					id: "1302000000000010"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1303000000000008"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_panel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1301000000000008"]
+			id: "130100000000000E"
+			rewards: [
+				{
+					count: 2
+					id: "130200000000001B"
+					item: {
+						count: 1
+						id: "create:display_link"
+					}
+					type: "item"
+				}
+				{
+					id: "130200000000001C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "130300000000000E"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

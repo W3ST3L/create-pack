@@ -1,0 +1,305 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "propulsion"
+	group: "2222222222222002"
+	icon: {
+		id: "createpropulsion:thruster"
+	}
+	id: "21C0000000000001"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21C1000000000001"
+			rewards: [
+				{
+					id: "33799055CBD15AC5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1B0470C275D259B4"
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "63081654A4A63CCA"
+				item: { count: 1, id: "simulated:white_portable_engine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21C1000000000001"]
+			id: "21C1000000000002"
+			rewards: [{
+				id: "3C11593789D4C9EF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "664CC795263B52AC"
+					item: { count: 1, id: "simulated:auger_shaft" }
+					type: "item"
+				}
+				{
+					id: "56139E6A3E53C44F"
+					item: { count: 1, id: "simulated:auger_cog" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21C1000000000001"]
+			id: "21C1000000000003"
+			rewards: [
+				{
+					id: "737C75611CA71353"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2B887F6063FE9655"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "7EFCED80B2C9CB7E"
+				item: { count: 1, id: "createpropulsion:cable" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21C1000000000003"]
+			id: "21C1000000000004"
+			rewards: [{
+				id: "168A3702AA3F7FF2"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [
+				{
+					id: "3B0E239EC852B020"
+					item: { count: 1, id: "createpropulsion:cable_relay" }
+					type: "item"
+				}
+				{
+					id: "2803FA6CB8888CC3"
+					item: { count: 1, id: "createpropulsion:cable_hub" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21C1000000000001"]
+			id: "21C1000000000005"
+			rewards: [{
+				id: "173FAA82144797D5"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1574D680A5672425"
+				item: { count: 1, id: "simulated:white_symmetric_sail" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21C1000000000005"]
+			id: "21C1000000000006"
+			rewards: [
+				{
+					id: "3E842397CD86852E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "357CF2B03B57C36F"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "3863C6F4204B9840"
+				item: { count: 1, id: "createpropulsion:copycat_wing" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21C1000000000006"]
+			id: "21C1000000000007"
+			rewards: [
+				{
+					id: "61F47F4465EC9466"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7588A50F9AD8B179"
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "63FE6622458A9780"
+					item: { count: 1, id: "createpropulsion:copycat_wing_8" }
+					type: "item"
+				}
+				{
+					id: "7855D86C63D0AFC9"
+					item: { count: 1, id: "createpropulsion:copycat_wing_12" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21C1000000000001"]
+			id: "21C1000000000008"
+			rewards: [
+				{
+					id: "27C5B01C5A73106B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "11BC38A890536D1B"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "1FBCE2DA0DEE7D80"
+				item: { count: 1, id: "createpropulsion:thruster" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["21C1000000000008"]
+			id: "21C1000000000009"
+			rewards: [
+				{
+					id: "6A2C575D46EF9E61"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "32D84CB365DADFE2"
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "30D2F23C622C2D49"
+				item: { count: 1, id: "createpropulsion:vector_thruster" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21C1000000000009"]
+			id: "21C1000000000010"
+			rewards: [
+				{
+					id: "2CFFC80E04493877"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1412928FB9D6E694"
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "5359310BB50E4840"
+				item: { count: 1, id: "createpropulsion:ion_thruster" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["21C1000000000008"]
+			id: "21C1000000000011"
+			rewards: [
+				{
+					id: "710FEC0613B590F9"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "42AA69AF16F7D480"
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "6FCA0C4A233041A3"
+					item: { count: 1, id: "createpropulsion:auto_glue" }
+					type: "item"
+				}
+				{
+					id: "406FB00FDF994746"
+					item: { count: 1, id: "createpropulsion:assembler_stick" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21C1000000000011"]
+			id: "21C1000000000012"
+			rewards: [
+				{
+					id: "4BDD96CDEB5F19F7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6C1AFBB21F1C6D73"
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "2F564AFC139518D4"
+					item: { count: 1, id: "createpropulsion:glued_contraption_cloner" }
+					type: "item"
+				}
+				{
+					id: "5938F0CAAD886E96"
+					item: { count: 1, id: "createpropulsion:contraption_remover" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -4.0d
+		}
+	]
+}

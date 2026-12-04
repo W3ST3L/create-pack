@@ -1,0 +1,42 @@
+{
+	id: "13C0000000000001"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			count: 32
+			id: "13C1000000000001"
+			item: {
+				count: 1
+				id: "create:track"
+			}
+		}
+		{
+			count: 4
+			id: "13C1000000000002"
+			item: {
+				count: 1
+				id: "create:railway_casing"
+			}
+		}
+		{ id: "13C1000000000003", item: { count: 1, id: "create:track_station" } }
+		{ id: "13C1000000000004", item: { count: 1, id: "create:controls" } }
+		{
+			count: 2
+			id: "13C1000000000005"
+			item: {
+				count: 1
+				id: "create:train_door"
+			}
+		}
+		{
+			count: 2
+			id: "13C1000000000006"
+			item: {
+				count: 1
+				id: "create:train_trapdoor"
+			}
+		}
+		{ id: "13C1000000000007", item: { count: 1, id: "createrailwaysnavigator:navigator" } }
+	]
+}

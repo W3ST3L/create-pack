@@ -1,0 +1,595 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "utilities_qol"
+	group: "5555555555555005"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "0607000000000001"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0607000000000010"
+			rewards: [
+				{
+					count: 16
+					id: "0607000000000012"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000013"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0607000000000011"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000010"]
+			id: "0607000000000020"
+			rewards: [
+				{
+					id: "0607000000000022"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000023"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000021"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000020"]
+			id: "0607000000000030"
+			rewards: [
+				{
+					count: 4
+					id: "0607000000000032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000033"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000031"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000030"]
+			id: "0607000000000040"
+			rewards: [
+				{
+					count: 2
+					id: "0607000000000043"
+					item: {
+						count: 1
+						id: "comforts:rope_and_nail"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000044"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0607000000000041"
+					item: { count: 1, id: "comforts:sleeping_bag_white" }
+					type: "item"
+				}
+				{
+					id: "0607000000000042"
+					item: { count: 1, id: "comforts:hammock_white" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000040"]
+			id: "0607000000000050"
+			rewards: [{
+				id: "0607000000000052"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000051"
+				item: { count: 1, id: "xpbook:xp_tome" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000050"]
+			id: "0607000000000060"
+			rewards: [
+				{
+					id: "0607000000000063"
+					item: {
+						count: 1
+						id: "waystones:bound_scroll"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0607000000000064"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0607000000000065"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0607000000000061"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+				{
+					id: "0607000000000062"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000060"]
+			id: "0607000000000070"
+			rewards: [{
+				id: "0607000000000072"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000071"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0607000000000020"]
+			id: "0607000000000100"
+			rewards: [
+				{
+					count: 2
+					id: "0607000000000102"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_1"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000103"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000101"
+				item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0607000000000100"]
+			id: "0607000000000110"
+			rewards: [
+				{
+					count: 4
+					id: "0607000000000112"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_1"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000113"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000111"
+				item: { count: 1, id: "storagedrawers:controller" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0607000000000110"]
+			id: "0607000000000120"
+			rewards: [
+				{
+					id: "0607000000000122"
+					item: {
+						count: 1
+						id: "storagedrawers:iron_storage_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000123"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000121"
+				item: { count: 1, id: "storagedrawers:compacting_drawers_3" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0607000000000100"]
+			id: "0607000000000130"
+			rewards: [{
+				id: "0607000000000132"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000131"
+				item: { count: 1, id: "storagedrawers:iron_storage_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0607000000000120"]
+			id: "0607000000000140"
+			rewards: [
+				{
+					count: 16
+					id: "0607000000000143"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000144"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0607000000000141"
+					item: { count: 1, id: "pipez:item_pipe" }
+					type: "item"
+				}
+				{
+					id: "0607000000000142"
+					item: { count: 1, id: "pipez:basic_upgrade" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0607000000000140"]
+			id: "0607000000000150"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0607000000000152"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0607000000000153"
+					type: "xp"
+					xp: 125
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000151"
+				item: { count: 1, id: "pipez:universal_pipe" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0607000000000010"]
+			id: "0607000000000200"
+			rewards: [
+				{
+					id: "0607000000000202"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000203"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000201"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000200"]
+			id: "0607000000000210"
+			rewards: [{
+				id: "0607000000000212"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000211"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000210"]
+			id: "0607000000000220"
+			rewards: [
+				{
+					count: 16
+					id: "0607000000000222"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000223"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000221"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000220"]
+			id: "0607000000000230"
+			rewards: [
+				{
+					count: 2
+					id: "0607000000000232"
+					item: {
+						count: 1
+						id: "elevatorid:elevator_white"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000233"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000231"
+				item: { count: 1, id: "elevatorid:elevator_white" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000230"]
+			id: "0607000000000240"
+			rewards: [{
+				id: "0607000000000242"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000241"
+				item: { count: 1, id: "torchmaster:megatorch" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000240"]
+			id: "0607000000000250"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0607000000000253"
+					table_id: 8935141660703064065L
+					type: "loot"
+				}
+				{
+					id: "0607000000000254"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0607000000000251"
+					item: { components: { "ftbquests:missing_item": "trashcans:item_trash_can" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0607000000000252"
+					item: { components: { "ftbquests:missing_item": "trashcans:liquid_trash_can" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0607000000000200"]
+			id: "0607000000000300"
+			rewards: [
+				{
+					id: "0607000000000303"
+					item: {
+						count: 1
+						id: "framedblocks:framed_wrench"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000304"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0607000000000301"
+					item: { count: 1, id: "framedblocks:framed_cube" }
+					type: "item"
+				}
+				{
+					id: "0607000000000302"
+					item: { count: 1, id: "framedblocks:framed_slope" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0607000000000300"]
+			id: "0607000000000310"
+			rewards: [
+				{
+					count: 32
+					id: "0607000000000312"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "0607000000000313"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0607000000000311"
+				item: { count: 1, id: "rechiseled:chisel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+}
