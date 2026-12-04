@@ -34,6 +34,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -59,8 +60,16 @@ def http_json(url: str, *, data: dict | None = None, cf: bool = False):
         headers["Content-Type"] = "application/json"
         body = json.dumps(data).encode()
     req = urllib.request.Request(url, data=body, headers=headers)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        detail = e.read(500).decode("utf-8", "replace")
+        hint = ""
+        if cf and e.code == 403:
+            hint = (" -- CurseForge rejected the API key. Check the CF_API_KEY secret is the"
+                    " key from https://console.curseforge.com (API keys), with no extra spaces.")
+        sys.exit(f"HTTP {e.code} from {url}: {detail.strip()[:300]}{hint}")
 
 
 def download(url: str, dest: Path) -> None:
