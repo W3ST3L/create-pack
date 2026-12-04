@@ -1,12 +1,12 @@
 name = "Create Ultimate Selection 2 (W3ST3L server)"
 author = "W3ST3L"
-version = "13.4.0"
+version = "13.7.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2528d5414d3224f876af12c806f606fd153fe9d500b5d21779a93c85c8e1bf06"
+hash = "c589e9de421d10ec14b28096be6e1e430995e758fdbba76ff5e077ee7a74f0bd"
 
 [versions]
 minecraft = "1.21.1"

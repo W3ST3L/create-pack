@@ -14,6 +14,6 @@
 
 	[performance.saving]
 		#The thread count used during saving and compressing of data from chiseled block entity.
-		# Default: 28
-		# Range: 1 ~ 56
+		# Default: 14
+		# Range: 1 ~ 28
 		thread-count = 14
