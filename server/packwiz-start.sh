@@ -18,6 +18,21 @@ BOOTSTRAP="packwiz-installer-bootstrap.jar"
 cd /home/container || exit 1
 log() { printf '\033[1m\033[36m[packwiz]\033[0m %s\n' "$*"; }
 
+# ---- 0. one-time switch to packwiz ------------------------------------------
+# Before packwiz, mods/ was hand-copied and held old duplicate jars that packwiz
+# would never remove. On the first run, move it aside and keep only the
+# hand-placed mods (listed one filename per line in .packwiz-manual-mods.txt).
+if [ ! -f .packwiz-migrated ] && [ -d mods ]; then
+  log "first run: moving old mods/ to mods.pre-packwiz/"
+  mv mods mods.pre-packwiz && mkdir mods
+  if [ -f .packwiz-manual-mods.txt ]; then
+    while IFS= read -r f; do
+      [ -n "$f" ] && [ -f "mods.pre-packwiz/$f" ] && cp -p "mods.pre-packwiz/$f" mods/ && log "kept hand-placed mod: $f"
+    done < .packwiz-manual-mods.txt
+  fi
+  touch .packwiz-migrated
+fi
+
 # ---- 1. sync the pack -------------------------------------------------------
 if [ ! -f "$BOOTSTRAP" ]; then
   log "downloading $BOOTSTRAP"
